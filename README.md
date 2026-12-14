@@ -1,4 +1,4 @@
-# httpServer · C++17 异步 TCP 网络库与 HTTP/1.1 框架
+# httpServer · C++17 TCP 网络库与 HTTP/1.1 框架
 
 基于 Linux 多 Reactor 模型实现 TCP 服务端和客户端，在其上提供 HTTP/1.1 增量解析、长连接、异步请求处理和流式响应。网络层参考 Muduo 的线程模型，HTTP 层使用 picohttpparser 解析起始行和首部。
 
