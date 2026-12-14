@@ -1,0 +1,35 @@
+# 构建产物
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+
+# 运行日志、pid、临时文件
+*.log
+*.pid
+# core dump 写成 core.<pid> / vgcore.<pid>，不要用一个裸 core 把源码目录也忽略掉
+core.[0-9]*
+vgcore.*
+tmp/
+.tmp-*/
+
+# 本地密钥和证书，不提交
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.csr
+
+# 编辑器和 Python 缓存
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+compile_commands.json
